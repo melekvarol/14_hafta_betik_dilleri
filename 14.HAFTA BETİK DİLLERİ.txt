@@ -1,0 +1,96 @@
+--ANGELA.HTML
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>hello melek</h1>
+
+<button type="button" onclick="document.getElementById('demo').innerHTML = 'charlie ve melekleri'">
+Click me to display Date and Time.</button>
+
+<p id="demo"></p>
+
+</body>
+</html> 
+
+--MELEK.HTML
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Merhaba melek</h1>
+
+<button type="button" onclick="document.getElementById('demo').innerHTML = Date()">
+Click me to display Date and Time.</button>
+
+<p id="demo"></p>
+
+</body>
+</html> 
+
+--13.örnek.html
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>What Can JavaScript Do?</h2>
+
+<p>JavaScript can change HTML attribute values.</p>
+
+<p>In this case JavaScript changes the value of the src (source) attribute of an image.</p>
+
+<button onclick="document.getElementById('myImage').src='indir(1).jfif'">Turn on the light</button>
+
+<img id="myImage" src="'indir(1).jfif'" style="width:100px">
+
+<button onclick="document.getElementById('myImage').src='indir.jfif'">Turn off the light</button>
+
+</body>
+</html>
+
+--1.ÖRNEK JAVASCRİPT HERHANGİ BİR SİTEDEN YAPMA
+arr=['nihal','nergis','melek','batur','a','b','c'];
+for( var i=0; i<arr.length;i++){
+alert(arr[i]);
+}
+
+**************************
+
+--SON ÖRNEK W3 SCHOOLSTAN YAPTIK CALLBACK
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>JavaScript Functions</h1>
+<h2>The setTimeout() Method</h2>
+<p>İsimler 1'er saniye arayla değişecek:</p>
+
+<h2 id="demo">başla</h2>
+
+<script>
+var deneme = ['nihal', 'nergis', 'melek'];
+var sira = 0;
+
+function isimDegistir() {
+  if (sira < deneme.length) {
+   
+    document.getElementById("demo").innerHTML = deneme[sira];
+ 
+    sira++;
+    setTimeout(isimDegistir, 1000);
+  } else {
+    document.getElementById("demo").innerHTML = "bitiş ";
+  }
+}
+
+setTimeout(isimDegistir, 1000);
+</script>
+
+</body>
+</html>
+
+
+
+
